@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --surface-glass: rgba(11, 14, 23, 0.82);
+  --surface-glass-elevated: rgba(17, 22, 36, 0.9);
+  --border-subtle: rgba(245, 240, 230, 0.12);
+  --border-champagne: rgba(226, 194, 134, 0.38);
+  --border-cyan: rgba(92, 225, 230, 0.42);
+  --text-primary: #f5f0e6;
+  --text-secondary: #cfc3b0;
+  --text-muted: #8e96aa;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: #06080d;
+  color: #f5f0e6;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+}
+
+/* Accessible champagne focus outline */
+:focus-visible {
+  outline: 2px solid #e2c286;
+  outline-offset: 2px;
+}
+
+/* Subtle architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06080d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262d3d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5a36;
+}
+
+/* Clean monochrome dossier output when printing via window.print() */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    overflow: visible !important;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update host URL once deployed to your production domain
+Sitemap: https://n-khushi.vercel.app/sitemap.xml

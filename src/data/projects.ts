@@ -42,6 +42,11 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
     links: [
       {
+        label: 'Live Demo',
+        url: 'https://protocolbmsce.in',
+        kind: 'live',
+      },
+      {
         label: 'GitHub Repo',
         url: 'https://github.com/must-not-be-namedd/Protocol_LeaderBoard',
         kind: 'github',
